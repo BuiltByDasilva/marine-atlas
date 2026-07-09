@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "MarineAtlas: Boat Repair Planner"
+  },
+  "extShortName": {
+    "message": "MarineAtlas"
+  },
+  "extDescription": {
+    "message": "Boat HIN validation, outboard tool staging, marine job cards, original diagrams, and Coast Guard-linked evidence."
+  }
+}
