@@ -1,2 +1,0 @@
-1365632b5fac2c99e053f3c5375637a950a47035aeac128f3e125887de5f8c1c  marine-atlas-chrome-extension-v1.5.0.zip
-14485b868387965a7c2a1bb0a6521ab8fe7bc5120124d52e40f2371cf689f47f  marine-atlas-marketing-assets-v1.5.0.zip

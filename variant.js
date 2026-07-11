@@ -1,6 +1,7 @@
 window.WA_VARIANT = {
   "id": "marine-atlas",
-  "name": "MarineAtlas: Boat Repair Planner",
+  "name": "Lil Mechanic's: MarineAtlas",
+  "familyPrefix": "Lil Mechanic's:",
   "brandPrefix": "Marine",
   "brandAccent": "Atlas",
   "mode": "boat",

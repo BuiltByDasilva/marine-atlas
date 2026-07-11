@@ -1,8 +1,8 @@
-# MarineAtlas Chrome Web Store Listing - Version 1.5.0
+# Lil Mechanic's: MarineAtlas Chrome Web Store Listing - Version 2.0.0
 
 ## Public Name
 
-MarineAtlas: Boat Repair Planner
+Lil Mechanic's: MarineAtlas
 
 ## Short Description
 
@@ -20,13 +20,15 @@ MarineAtlas is a free, open-source, ad-free American field guide for its specifi
 
 A dockside planner built around vessel identity boundaries and seaworthiness checks, with no claim that a format-valid HIN proves registration or ownership.
 
-### Version 1.5 Features
+### Version 2.0 Features
 
 - Local U.S. HIN structure validation with no registry, title, ownership, or status claim.
 - A Yamaha F150 water-pump job card covering lower-unit support, shift linkage, impeller orientation, cooling verification, and shifting closeout.
 - Marine-specific corrosion, drain-pan, fluid-containment, and environmental cautions.
 - Coast Guard HIN and federal vessel-software repair source links.
-- No remote API host permission; identifiers, notes, and checks remain in local extension storage.
+- The HIN remains local while Wrenchie reads current Coast Guard and MARAD rulemaking from official public sources.
+- Mr. Wrenchie, the interactive Lil Mechanic's guide, provides context-aware next steps and shortcuts to identity, tools, safety gates, and source-backed guidance.
+- Mr. Wrenchie's Source Desk includes official rulemaking, legislation, recall context where applicable, legal-status labels, safety lessons, local search, bookmarks, and source caching.
 
 ### Accuracy And Safety Boundary
 
@@ -58,8 +60,8 @@ The app contains no ads, analytics, affiliate links, accounts, subscriptions, pa
 
 ## Store Assets
 
-- Extension ZIP: `dist/marine-atlas-chrome-extension-v1.5.0.zip`
-- Marketing ZIP: `dist/marine-atlas-marketing-assets-v1.5.0.zip`
+- Extension ZIP: `dist/marine-atlas-chrome-extension-v2.0.0.zip`
+- Marketing ZIP: `dist/marine-atlas-marketing-assets-v2.0.0.zip`
 - Icon: `assets/apps/marine-atlas/icon-128.png`
 - Screenshots: `screenshots/marine-atlas/store-screenshot-1.png` through `store-screenshot-5.png`
 - Small tile: `marketing/apps/marine-atlas/small-promo-tile-440x280.png`
@@ -71,8 +73,8 @@ The app contains no ads, analytics, affiliate links, accounts, subscriptions, pa
 
 ## Privacy Dashboard Disclosure
 
-- User input handled: 12-character U.S. hull identification number (HIN) plus local repair selections, checks, and notes.
-- Network behavior: The identifier is checked locally. This package has no host permission and does not contact a registry, government API, or JerseyPublishers server.
+- User input handled: 12-character U.S. hull identification number (HIN) plus local repair selections, checks, notes, Wrenchie searches, and saved briefs.
+- Network behavior: The identifier is checked locally and is not sent to a registry, government API, or JerseyPublishers server. Wrenchie does not send the locally checked identifier to a recall API. Wrenchie retrieves agency rules and notices from `https://www.federalregister.gov/*` and transportation-related legislation presented to the President from `https://www.congress.gov/*`. Feed results and saved briefs are cached locally.
 - Local behavior: selected equipment, checks, notes, preferences, and imported open-data packs are stored in the extension's local Chrome storage.
 - No browsing history, website content, precise location, contacts, authentication, financial, health, or communications data.
 - No advertising, sale, profiling, lending, analytics, or routine human review.
@@ -81,9 +83,11 @@ The app contains no ads, analytics, affiliate links, accounts, subscriptions, pa
 
 ## Permissions Justification
 
-`storage`: Saves equipment selections, repair checks, local notes, imported open-data packs, and workspace preferences in the user's Chrome profile.
+`storage`: Saves equipment selections, repair checks, local notes, imported open-data packs, Wrenchie feed cache, saved briefs, and workspace preferences in the user's Chrome profile.
 
-No host permissions are requested.
+`https://www.federalregister.gov/*`: Retrieves current rules, proposed rules, and notices for the app's transportation agencies.
+
+`https://www.congress.gov/*`: Retrieves the official Bills Presented to the President RSS feed and filters transportation matches locally.
 
 ## Reviewer Test Instructions
 
@@ -91,7 +95,7 @@ No host permissions are requested.
 2. Confirm the result says format valid and does not claim a registry lookup.
 3. Click Run Yamaha F150 impeller demo.
 4. Verify gearcase support, shift-linkage, cooling-output, leak, and shifting closeout checks.
-5. Inspect the manifest and confirm there is no host_permissions key.
+5. Open Wrenchie Desk, select Safety library, and confirm marine guidance and legal-status labels appear.
 
 ## Suggested Screenshot Captions
 
@@ -103,4 +107,4 @@ No host permissions are requested.
 
 ## Release Notes
 
-Version 1.5 launches MarineAtlas as one focused member of the Atlas repair-reference family. It adds persistent job cards, domain-specific safety gates, original diagrams, evidence validation, a dedicated identifier workflow, patriotic visual identity, and complete privacy and review disclosures. It remains free, ad-free, account-free, and open source.
+Version 2.0 establishes the `Lil Mechanic's:` product family and introduces Mr. Wrenchie as an interactive repair guide across the workspace, popup, iconography, and source desk. He provides context-aware next steps, workflow shortcuts, official rulemaking, legislative watch, model-level recall context where applicable, source-backed safety lessons, clear legal-status labels, local search, bookmarks, and caching. MarineAtlas remains free, ad-free, account-free, and open source.
